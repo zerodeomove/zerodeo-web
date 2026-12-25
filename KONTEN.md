@@ -11,9 +11,9 @@ Sumber kebenaran untuk semua teks di website. Jangan menambah klaim di luar doku
 
 ## Formula: tiga hal yang harus dijelaskan
 
-1. **2 bahan antiperspirant**: aluminium sesquichlorohydrate dan zinc phenolsulfonate. Di kemasan disebut **Dual Active Shield**.
-2. **Alpha arbutin**: ada di keenam varian. Bantu mencerahkan ketiak gelap dengan pemakaian rutin.
-3. **Menthol**: sensasi dingin saat dipakai, segar di awal aktivitas. (Ikon: `assets/logo/ikon-dingin.png`)
+1. **Dual Active Shield**: aluminium sesquichlorohydrate (antiperspirant, bantu kurangi keringat) dan zinc phenolsulfonate (bantu lawan bau). Hingga 48 jam, semua varian.
+2. **Alpha arbutin**: bantu mencerahkan ketiak dengan pemakaian rutin. Hanya Crystal Glow, Bright Aura, Vital Fresh, Zen Protect.
+3. **Menthyl lactate**: turunan menthol, sensasi dingin yang lembut. Semua varian. (Ikon: `assets/logo/ikon-dingin.png`)
 
 ## Enam varian
 
@@ -22,21 +22,21 @@ Sumber kebenaran untuk semua teks di website. Jangan menambah klaim di luar doku
 | Crystal Glow | Glow & Shield | Roll on 40 ml, for Women | Kerja kantor. Wanita kantoran dan fashion. | Amethyst, feminin, segar | `assets/produk/crystal-glow-rollon.jpg` (pink) |
 | Bright Aura | Bright & Confidence | Spray 60 ml, for Women | Kerja kantor. Wanita kantoran, fashion, ibu rumah tangga muda. | Floral feminin, segar | `assets/produk/bright-aura-spray.jpg` (magenta) |
 | Daily Active | Extra Shield | Roll on 40 ml | Kerja lapangan. Sales, marketing, driver. Pria dan wanita. | Bunga moringa, floral | `assets/produk/daily-active-rollon.jpg` (kuning) |
-| Max Fresh | Extra Cooling | Roll on 40 ml | Olahraga: gym, lari, boxing, hiking. Juga pekerja lapangan. | Mint | `assets/produk/max-fresh-rollon.jpg` (biru muda) |
+| Max Fresh | Extra Cooling | Roll on 40 ml | Olahraga: gym, lari, boxing, hiking. Pria dan wanita. | Mint | `assets/produk/max-fresh-rollon.jpg` (biru muda) |
 | Vital Fresh | Max Fresh & Brightening | Spray 60 ml | Olahraga: lari, tenis, basket. Pria dan wanita. | Hideout, unisex | `assets/produk/vital-fresh-spray.jpg` (biru) |
 | Zen Protect | Bright Confidence | Spray 60 ml | Olahraga berat, indoor dan outdoor. Pria dan wanita. | Parfum "lavish", unisex | `assets/produk/zen-protect-spray.jpg` (kuning) |
 
-Kandungan: semua varian punya 2 antiperspirant, alpha arbutin, dan menthol. **Vital Fresh dan Zen Protect** juga mengandung zat antibakteri.
+Kandungan per varian: lihat Aturan klaim di bawah.
 Semua aroma: tipis, nyaman seharian.
 
 ### Kalimat siap pakai per varian
 
-- **Crystal Glow**. Hook: "Ketiak cerah, tetap kering hingga 48 jam." Manfaat: "Alpha arbutin bantu cerahkan ketiak, perlindungan hingga 48 jam." Wangi: "Amethyst yang lembut. Aman di ruang meeting, nggak ganggu orang sebelah."
-- **Bright Aura**. Hook: "Dingin, wangi feminin, dan alpha arbutin untuk ketiak cerah." Manfaat: "Alpha arbutin bantu cerahkan ketiak gelap, plus 2 bahan antiperspirant." Wangi: "Floral feminin yang tipis, enak dari meeting pagi sampai lembur."
-- **Daily Active**. Hook: "Dual Active Shield, perlindungan hingga 48 jam di lapangan." Manfaat: "2 bahan antiperspirant tahan keringat dan bau hingga 48 jam, tanpa noda di baju." Wangi: "Moringa floral yang kalem. Seharian di jalan, nggak bikin enek."
-- **Max Fresh**. Hook: "Dinginnya kerasa dari olesan pertama." Manfaat: "Sensasi dingin tahan lama dan perlindungan antiperspirant hingga 48 jam." Wangi: "Mint tipis. Habis keringetan yang tersisa segar, bukan bau campur parfum."
-- **Vital Fresh**. Hook: "Segar habis lari, ketiak tetap terawat." Manfaat: "Kesegaran tahan lama, alpha arbutin bantu cerahkan, plus zat antibakteri." Wangi: "Hideout yang tipis, nggak bentrok dengan parfum sehabis olahraga."
-- **Zen Protect**. Hook: "Untuk yang geraknya nggak setengah-setengah." Manfaat: "Nyaman sepanjang hari: 2 antiperspirant, alpha arbutin, dan zat antibakteri." Wangi: "Lavish unisex yang lembut, pas dipakai pria maupun wanita."
+- **Crystal Glow**. Hook: "Bantu jaga ketiak kering hingga 48 jam." Manfaat: "Bantu mencerahkan dan melembapkan ketiak, terasa halus. Perlindungan hingga 48 jam." Wangi: "Amethyst yang lembut. Aman di ruang meeting, nggak ganggu orang sebelah."
+- **Bright Aura**. Hook: "Dingin, wangi feminin, dan alpha arbutin yang bantu cerahkan ketiak." Manfaat: "Alpha arbutin bantu mencerahkan, ketiak terasa segar dan kering. Perlindungan hingga 48 jam." Wangi: "Floral feminin yang tipis, enak dari meeting pagi sampai lembur."
+- **Daily Active**. Hook: "Dual Active Shield, perlindungan hingga 48 jam di lapangan." Manfaat: "Perlindungan harian dari keringat dan bau hingga 48 jam, bantu melembapkan ketiak." Wangi: "Moringa floral yang kalem. Seharian di jalan, nggak bikin enek."
+- **Max Fresh**. Hook: "Dinginnya kerasa dari olesan pertama." Manfaat: "Kontrol keringat intensif dengan sensasi dingin yang lembut. Perlindungan hingga 48 jam." Wangi: "Mint tipis. Habis keringetan yang tersisa segar, bukan bau campur parfum."
+- **Vital Fresh**. Hook: "Segar habis lari, ketiak tetap terawat." Manfaat: "CPC bantu melawan bau akibat keringat, alpha arbutin bantu mencerahkan. Perlindungan hingga 48 jam." Wangi: "Hideout yang tipis, nggak bentrok dengan parfum sehabis olahraga."
+- **Zen Protect**. Hook: "Untuk yang geraknya nggak setengah-setengah." Manfaat: "CPC bantu melawan bau akibat keringat, alpha arbutin bantu mencerahkan. Perlindungan hingga 48 jam." Wangi: "Lavish unisex yang lembut, pas dipakai pria maupun wanita."
 
 ## Momen pakai
 
@@ -58,9 +58,9 @@ Semua aroma: tipis, nyaman seharian.
 
 ## USP siap pakai
 
-1. 2 bahan antiperspirant dalam 1 formula: "Dual Active Shield. Roll on melindungi hingga 48 jam."
-2. Alpha arbutin untuk ketiak cerah: "Dengan alpha arbutin, bantu mencerahkan ketiak gelap."
-3. Sensasi dingin dari menthol: "Dingin pas disemprot, segar pas mulai gerak."
+1. Perlindungan hingga 48 jam, semua varian: "Bantu mengurangi keringat dan melawan bau."
+2. Alpha arbutin (4 varian): "Bantu mencerahkan ketiak dengan pemakaian rutin."
+3. Sensasi dingin dari menthyl lactate: "Dingin yang lembut saat dipakai, segar saat mulai gerak."
 4. 6 varian untuk 3 momen gerak: "Kantor, lapangan, atau olahraga? Ada Zerodeo-nya."
 5. Wangi tipis, nyaman seharian: "Wanginya nggak lebay, tapi enak dipakai seharian."
 
@@ -80,19 +80,20 @@ Lembut, nggak nyengat, enak dipakai dari pagi sampai malam.
 
 ## FAQ (yang boleh tampil di web)
 
-- **Bedanya roll on dan spray?** Sama-sama 2 bahan antiperspirant. Roll on untuk olesan tepat, spray terasa dingin dan cepat.
-- **Bisa dipakai pria?** Daily Active, Vital Fresh, Zen Protect untuk pria dan wanita. Crystal Glow dan Bright Aura khusus wanita.
-- **Kapan ketiak terlihat cerah?** Bertahap dengan pemakaian rutin, beda tiap orang.
+- **Bedanya roll on dan spray?** Sama-sama Dual Active Shield hingga 48 jam. Roll on terasa lembut dan tidak lengket, spray cepat kering.
+- **Bisa dipakai pria?** Daily Active, Max Fresh, Vital Fresh, dan Zen Protect untuk pria dan wanita. Crystal Glow dan Bright Aura khusus wanita.
+- **Kapan ketiak terlihat cerah?** Bertahap dengan pemakaian rutin, beda tiap orang. Alpha arbutin ada di Crystal Glow, Bright Aura, Vital Fresh, dan Zen Protect.
 - **Bikin noda kuning di baju?** Roll on tidak meninggalkan noda di pakaian. Tetap tunggu kering sebelum berpakaian.
-- **Boleh setelah cukur?** Hindari kulit luka atau iritasi. Kalau perih atau merah, hentikan pemakaian.
-- **Aman untuk ibu hamil?** Belum ada data khusus. Sarankan konsultasi dengan dokter.
-
-Jangan tampilkan dulu (datanya belum ada): nomor notifikasi BPOM, kandungan alkohol, nama bahan antibakteri.
+- **Boleh setelah cukur?** Jangan langsung setelah cukur atau waxing. Tunggu sampai kulit tenang. Kalau perih atau merah, hentikan pemakaian.
+- **Aman untuk ibu hamil?** Belum ada penelitian khusus pada ibu hamil, dan kulit saat hamil cenderung lebih sensitif. Konsultasikan dulu dengan dokter.
+- **Sudah terdaftar BPOM?** Sudah, keenam varian. Nomornya ada di detail tiap varian dan bisa dicek di cekbpom.pom.go.id.
+- **Halal? Ada alkoholnya?** Halal ID35110042307180226. Formulanya mengandung alkohol, tapi bebas paraben dan baking soda.
+- **Aluminium aman di deodoran?** Penyerapan lewat kulit sangat rendah. SCCS, komite ilmiah Uni Eropa, menilai aman pada kadar maksimum yang ditetapkan (SCCS, Submission III, 2023).
 
 ## Aturan klaim (WAJIB diikuti di semua teks web)
 
 Sumber: Product Knowledge Eksternal, 23 Desember 2026. Kalau teks lain di file ini berbeda, bagian ini yang berlaku.
-Halaman `/cerita` sudah mengikuti aturan ini. `index.html` dan `js/main.js` belum.
+Berlaku untuk `index.html` dan `/cerita`.
 
 Boleh untuk semua varian:
 - "Bantu mengurangi keringat", "bantu melawan bau keringat", "bantu menjaga ketiak kering".

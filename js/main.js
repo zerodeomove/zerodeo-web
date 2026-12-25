@@ -8,20 +8,20 @@
       format: "Roll on 40 ml · for Women", tint: "#F5D3E2",
       aroma: "Amethyst, feminin, segar",
       untuk: "Kerja kantor. Wanita kantoran dan fashion.",
-      hook: "Ketiak cerah, tetap kering hingga 48 jam.",
-      manfaat: "Alpha arbutin bantu cerahkan ketiak, perlindungan hingga 48 jam.",
+      hook: "Bantu jaga ketiak kering hingga 48 jam.",
+      manfaat: "Bantu mencerahkan dan melembapkan ketiak, terasa halus. Perlindungan hingga 48 jam.",
       wangi: "Amethyst yang lembut. Aman di ruang meeting, nggak ganggu orang sebelah.",
-      antibakteri: false
+      arbutin: true, cpc: false, bpom: "NA18260900288"
     },
     {
       id: "bright-aura", nama: "Bright Aura", kemasan: "Bright & Confidence", tipe: "spray",
       format: "Spray 60 ml · for Women", tint: "#EFCFE1",
       aroma: "Floral feminin, segar",
       untuk: "Kerja kantor. Wanita kantoran, fashion, ibu rumah tangga muda.",
-      hook: "Dingin, wangi feminin, dan alpha arbutin untuk ketiak cerah.",
-      manfaat: "Alpha arbutin bantu cerahkan ketiak gelap, plus 2 bahan antiperspirant.",
+      hook: "Dingin, wangi feminin, dan alpha arbutin yang bantu cerahkan ketiak.",
+      manfaat: "Alpha arbutin bantu mencerahkan, ketiak terasa segar dan kering. Perlindungan hingga 48 jam.",
       wangi: "Floral feminin yang tipis, enak dari meeting pagi sampai lembur.",
-      antibakteri: false
+      arbutin: true, cpc: false, bpom: "NA18260900283"
     },
     {
       id: "daily-active", nama: "Daily Active", kemasan: "Extra Shield", tipe: "rollon",
@@ -29,19 +29,19 @@
       aroma: "Bunga moringa, floral",
       untuk: "Kerja lapangan. Sales, marketing, driver. Pria dan wanita.",
       hook: "Dual Active Shield, perlindungan hingga 48 jam di lapangan.",
-      manfaat: "2 bahan antiperspirant tahan keringat dan bau hingga 48 jam, tanpa noda di baju.",
+      manfaat: "Perlindungan harian dari keringat dan bau hingga 48 jam, bantu melembapkan ketiak.",
       wangi: "Moringa floral yang kalem. Seharian di jalan, nggak bikin enek.",
-      antibakteri: false
+      arbutin: false, cpc: false, bpom: "NA18260900285"
     },
     {
       id: "max-fresh", nama: "Max Fresh", kemasan: "Extra Cooling", tipe: "rollon",
       format: "Roll on 40 ml", tint: "#D5E6F0",
       aroma: "Mint",
-      untuk: "Olahraga: gym, lari, boxing, hiking. Juga pekerja lapangan.",
+      untuk: "Olahraga: gym, lari, boxing, hiking. Pria dan wanita.",
       hook: "Dinginnya kerasa dari olesan pertama.",
-      manfaat: "Sensasi dingin tahan lama dan perlindungan antiperspirant hingga 48 jam.",
+      manfaat: "Kontrol keringat intensif dengan sensasi dingin yang lembut. Perlindungan hingga 48 jam.",
       wangi: "Mint tipis. Habis keringetan yang tersisa segar, bukan bau campur parfum.",
-      antibakteri: false
+      arbutin: false, cpc: false, bpom: "NA18260900286"
     },
     {
       id: "vital-fresh", nama: "Vital Fresh", kemasan: "Max Fresh & Brightening", tipe: "spray",
@@ -49,19 +49,19 @@
       aroma: "Hideout, unisex",
       untuk: "Olahraga: lari, tenis, basket. Pria dan wanita.",
       hook: "Segar habis lari, ketiak tetap terawat.",
-      manfaat: "Kesegaran tahan lama, alpha arbutin bantu cerahkan, plus zat antibakteri.",
+      manfaat: "CPC bantu melawan bau akibat keringat, alpha arbutin bantu mencerahkan. Perlindungan hingga 48 jam.",
       wangi: "Hideout yang tipis, nggak bentrok dengan parfum sehabis olahraga.",
-      antibakteri: true
+      arbutin: true, cpc: true, bpom: "NA18260900282"
     },
     {
       id: "zen-protect", nama: "Zen Protect", kemasan: "Bright Confidence", tipe: "spray",
-      format: "Spray 60 ml", tint: "#F1EBC4",
+      format: "Spray 60 ml", tint: "#CDE5F5",
       aroma: "Parfum “lavish”, unisex",
       untuk: "Olahraga berat, indoor dan outdoor. Pria dan wanita.",
       hook: "Untuk yang geraknya nggak setengah-setengah.",
-      manfaat: "Nyaman sepanjang hari: 2 antiperspirant, alpha arbutin, dan zat antibakteri.",
+      manfaat: "CPC bantu melawan bau akibat keringat, alpha arbutin bantu mencerahkan. Perlindungan hingga 48 jam.",
       wangi: "Lavish unisex yang lembut, pas dipakai pria maupun wanita.",
-      antibakteri: true
+      arbutin: true, cpc: true, bpom: "NA18260900281"
     }
   ];
 
@@ -156,18 +156,21 @@
     document.getElementById("detail-wangi").textContent = v.wangi;
     document.getElementById("detail-untuk").textContent = v.untuk;
 
-    /* Aturan klaim: "48 jam · tidak bernoda" hanya roll on; antibakteri hanya Vital Fresh & Zen Protect */
+    /* Aturan klaim (KONTEN.md): 48 jam untuk semua varian; tidak bernoda hanya roll on */
     var badges = document.getElementById("detail-badges");
     badges.textContent = "";
-    if (v.tipe === "rollon") badges.appendChild(el("li", { text: "48 jam · tidak bernoda" }));
-    if (v.antibakteri) badges.appendChild(el("li", { text: "Mengandung zat antibakteri" }));
+    ["Hingga 48 jam", v.tipe === "rollon" ? "Tidak bernoda di baju" : "Cepat kering"]
+      .forEach(function (t) { badges.appendChild(el("li", { text: t })); });
     badges.hidden = !badges.children.length;
 
     var kand = document.getElementById("detail-kandungan");
     kand.textContent = "";
-    ["2 bahan antiperspirant (Dual Active Shield): aluminium sesquichlorohydrate dan zinc phenolsulfonate",
-      "Alpha arbutin", "Menthol"].concat(v.antibakteri ? ["Zat antibakteri"] : [])
+    ["Aluminium sesquichlorohydrate, bantu mengurangi keringat", "Zinc phenolsulfonate, bantu melawan bau",
+      v.cpc && "Cetylpyridinium chloride (CPC), bantu melawan bau akibat keringat",
+      v.arbutin && "Alpha arbutin, bantu mencerahkan ketiak", "Menthyl lactate, sensasi dingin yang lembut"].filter(Boolean)
       .forEach(function (t) { kand.appendChild(el("li", { text: t })); });
+
+    document.getElementById("detail-izin").textContent = "BPOM " + v.bpom + " · Halal ID35110042307180226";
 
     if (typeof dialog.showModal === "function") dialog.showModal();
     else dialog.setAttribute("open", "");
