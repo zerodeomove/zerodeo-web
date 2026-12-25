@@ -260,8 +260,8 @@ button { font: inherit; color: inherit; }
 .bahan-2::after, .bahan-4::after, .bahan.dua .bahan-3::after { left: auto !important; right: 100%; }
 /* Tablet tegak: botol lebih pendek dari layar, kartu ikut turun */
 @media (min-width: 761px) and (orientation: portrait) {
-  .bahan li.bahan-1, .bahan li.bahan-2, .bahan.dua li.bahan-1, .bahan.dua li.bahan-3 { top: 50%; }
-  .bahan:not(.dua) li.bahan-3, .bahan li.bahan-4 { top: 69%; }
+  .bahan.bahan li.bahan-1, .bahan.bahan li.bahan-2, .bahan.dua li.bahan-1, .bahan.dua li.bahan-3 { top: 50%; }
+  .bahan.bahan:not(.dua) li.bahan-3, .bahan li.bahan-4 { top: 71%; }
 }
 .bahan li[hidden], .note[hidden] { display: none; }
 
