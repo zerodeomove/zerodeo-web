@@ -351,6 +351,7 @@ button { font: inherit; color: inherit; }
 .site-footer { background: var(--cloud); padding: 40px 0 48px; }
 .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .footer-row img { width: 140px; }
+.footer-row a { font-size: 15px; font-weight: 600; text-underline-offset: 4px; padding: 10px 0; }
 .footer-row p { font-size: 14px; color: var(--ink-soft); }
 
 /* Panel beli: kartu di tengah (laptop), panel dari bawah (HP). Latar digelapkan dan sedikit buram. */

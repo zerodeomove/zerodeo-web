@@ -75,6 +75,16 @@
     { nama: "Ibu rumah tangga muda", varian: ["crystal-glow", "bright-aura", "zen-protect"] }
   ];
 
+  /* Halaman produk Shopee per varian. Sama dengan TOKO di js/cerita.js: kalau berubah, ganti keduanya. */
+  var SHOPEE = {
+    "crystal-glow": "https://shopee.co.id/product/1937763407/48321273547",
+    "bright-aura": "https://shopee.co.id/product/1937763407/57671268111",
+    "daily-active": "https://shopee.co.id/product/1937763407/40736537079",
+    "max-fresh": "https://shopee.co.id/product/1937763407/57521247399",
+    "vital-fresh": "https://shopee.co.id/product/1937763407/42686617645",
+    "zen-protect": "https://shopee.co.id/product/1937763407/43186613325"
+  };
+
   var byId = {};
   VARIAN.forEach(function (v) { byId[v.id] = v; });
 
@@ -170,6 +180,12 @@
       v.arbutin && "Alpha arbutin, bantu mencerahkan ketiak", "Menthyl lactate, sensasi dingin yang lembut"].filter(Boolean)
       .forEach(function (t) { kand.appendChild(el("li", { text: t })); });
 
+    var shopee = document.getElementById("detail-shopee");
+    shopee.href = SHOPEE[v.id];
+    shopee.setAttribute("aria-label", "Beli " + v.nama + " di Shopee");
+    var cerita = document.getElementById("detail-cerita");
+    cerita.href = "cerita?varian=" + v.id;
+    cerita.setAttribute("aria-label", "Lihat cerita " + v.nama);
     document.getElementById("detail-izin").textContent = "BPOM " + v.bpom + " · Halal ID35110042307180226";
 
     if (typeof dialog.showModal === "function") dialog.showModal();

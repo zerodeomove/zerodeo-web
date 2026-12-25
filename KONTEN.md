@@ -120,6 +120,8 @@ Max Fresh NA18260900286, Vital Fresh NA18260900282, Zen Protect NA18260900281.
 
 Tombol "Beli" membuka panel pilihan toko. Tautannya diisi di `js/cerita.js`, di bagian `TOKO` paling atas:
 
+Halaman utama memakai tautan yang sama di `js/main.js` (`SHOPEE`) dan `index.html` (TikTok Shop). Kalau berubah, ganti di semua tempat itu.
+
 - `toko`: halaman toko Zerodeo di marketplace itu (wajib). Kalau kosong, tombolnya tertulis "Tautan menyusul".
 - `varian`: halaman produk per varian (opsional). Varian yang kosong otomatis ke halaman toko.
 
