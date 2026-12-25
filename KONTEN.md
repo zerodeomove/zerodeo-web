@@ -91,20 +91,29 @@ Jangan tampilkan dulu (datanya belum ada): nomor notifikasi BPOM, kandungan alko
 
 ## Aturan klaim (WAJIB diikuti di semua teks web)
 
-Boleh:
-- "Hingga 48 jam" dan "tidak bernoda": **hanya untuk roll on** (Crystal Glow, Daily Active, Max Fresh).
-- "Alpha arbutin, bantu cerahkan" (pakai kata "bantu" atau "tampak").
-- "Wangi lembut, nyaman seharian".
-- "Mengandung zat antibakteri": hanya Zen Protect dan Vital Fresh, tanpa angka.
-- Untuk spray, pakai "sepanjang hari", bukan "48 jam".
+Sumber: Product Knowledge Eksternal, 23 Desember 2026. Kalau teks lain di file ini berbeda, bagian ini yang berlaku.
+Halaman `/cerita` sudah mengikuti aturan ini. `index.html` dan `js/main.js` belum.
+
+Boleh untuk semua varian:
+- "Bantu mengurangi keringat", "bantu melawan bau keringat", "bantu menjaga ketiak kering".
+- "Perlindungan hingga 48 jam" (roll on dan spray).
+- "Tanpa paraben, tanpa baking soda".
+- Menthyl lactate (turunan menthol), sensasi dingin yang lembut. Jangan ditulis "menthol" saja.
+
+Hanya varian tertentu:
+- Alpha arbutin, "bantu mencerahkan": Crystal Glow, Bright Aura, Vital Fresh, Zen Protect. **Tidak ada** di Daily Active dan Max Fresh.
+- CPC (cetylpyridinium chloride), "bantu melawan bau akibat keringat": Vital Fresh, Zen Protect.
+- Lembut, lembap, tidak lengket, tidak bernoda: hanya roll on.
 
 Jangan dipakai:
-- "48 jam" untuk spray.
-- Angka cerah ("5x lebih cerah", "[X]% lebih cerah") atau "membunuh [X]% bakteri".
-- "Paling ampuh", "nomor 1", "putih instan", "langsung cerah".
-- Istilah medis atau "menyembuhkan".
-- Nama merek parfum lain.
-- Janji jangka waktu hasil cerah.
+- "Antibakteri", "antikuman", "membunuh [X]% kuman".
+- "Bebas alkohol" (formula mengandung etanol).
+- "Keringat berhenti total", "hilang bau permanen".
+- "Memutihkan", "putih instan", angka cerah, janji jangka waktu hasil cerah.
+- "Paling ampuh", "nomor 1", istilah medis atau "menyembuhkan", nama merek lain.
+
+Izin: Halal ID35110042307180226. BPOM: Crystal Glow NA18260900288, Bright Aura NA18260900283, Daily Active NA18260900285,
+Max Fresh NA18260900286, Vital Fresh NA18260900282, Zen Protect NA18260900281.
 
 ## Tautan toko (halaman /cerita)
 

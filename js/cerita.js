@@ -8,20 +8,22 @@
       format: "Roll on 40 ml · for Women", tint: "#F5D3E2", aksen: "#B83E76",
       momen: "kantor", aroma: "Amethyst, feminin, segar", aromaUtama: "Amethyst.",
       untuk: "Kerja kantor. Wanita kantoran dan fashion.", gender: "Khusus wanita",
-      hook: "Ketiak cerah, tetap kering hingga 48 jam.",
-      manfaat: "Alpha arbutin bantu cerahkan ketiak, perlindungan hingga 48 jam.",
+      hook: "Bantu jaga ketiak kering hingga 48 jam.",
+      manfaat: "Bantu mencerahkan dan melembapkan ketiak, terasa halus.",
       wangi: "Amethyst yang lembut. Aman di ruang meeting, nggak ganggu orang sebelah.",
-      antibakteri: false
+      arbutin: true, cpc: false, bpom: "NA18260900288",
+      penuh: "#F29BC1", angka: "#7D0646", kuat: "#F7B3D3", kabut: "#F0409A"
     },
     {
       id: "bright-aura", nama: "Bright Aura", kemasan: "Bright & Confidence", tipe: "spray",
       format: "Spray 60 ml · for Women", tint: "#F3D3E5", aksen: "#A82C72",
       momen: "kantor", aroma: "Floral feminin, segar", aromaUtama: "Floral feminin.",
       untuk: "Kerja kantor. Wanita kantoran, fashion, ibu rumah tangga muda.", gender: "Khusus wanita",
-      hook: "Dingin, wangi feminin, dan alpha arbutin untuk ketiak cerah.",
-      manfaat: "Alpha arbutin bantu cerahkan ketiak gelap, plus 2 bahan antiperspirant.",
+      hook: "Dingin, wangi feminin, dan alpha arbutin yang bantu cerahkan ketiak.",
+      manfaat: "Alpha arbutin bantu mencerahkan, ketiak terasa segar dan kering.",
       wangi: "Floral feminin yang tipis, enak dari meeting pagi sampai lembur.",
-      antibakteri: false
+      arbutin: true, cpc: false, bpom: "NA18260900283",
+      penuh: "#C4177A", angka: "#FFD3E8", kuat: "#F5AED4", kabut: "#E8389A"
     },
     {
       id: "daily-active", nama: "Daily Active", kemasan: "Extra Shield", tipe: "rollon",
@@ -29,19 +31,21 @@
       momen: "lapangan", aroma: "Bunga moringa, floral", aromaUtama: "Bunga moringa.",
       untuk: "Kerja lapangan. Sales, marketing, driver. Pria dan wanita.", gender: "Pria dan wanita",
       hook: "Dual Active Shield, perlindungan hingga 48 jam di lapangan.",
-      manfaat: "2 bahan antiperspirant tahan keringat dan bau hingga 48 jam, tanpa noda di baju.",
+      manfaat: "Perlindungan harian dari keringat dan bau, bantu melembapkan ketiak.",
       wangi: "Moringa floral yang kalem. Seharian di jalan, nggak bikin enek.",
-      antibakteri: false
+      arbutin: false, cpc: false, bpom: "NA18260900285",
+      penuh: "#FFD21F", angka: "#111111", kuat: "#FFE272", kabut: "#FFB800"
     },
     {
       id: "max-fresh", nama: "Max Fresh", kemasan: "Extra Cooling", tipe: "rollon",
       format: "Roll on 40 ml", tint: "#D5E6F0", aksen: "#1D6CA3",
       momen: "olahraga", aroma: "Mint", aromaUtama: "Mint.",
-      untuk: "Olahraga: gym, lari, boxing, hiking. Juga pekerja lapangan.", gender: "",
+      untuk: "Olahraga: gym, lari, boxing, hiking. Pria dan wanita.", gender: "Pria dan wanita",
       hook: "Dinginnya kerasa dari olesan pertama.",
-      manfaat: "Sensasi dingin tahan lama dan perlindungan antiperspirant hingga 48 jam.",
+      manfaat: "Kontrol keringat intensif dengan sensasi dingin yang lembut.",
       wangi: "Mint tipis. Habis keringetan yang tersisa segar, bukan bau campur parfum.",
-      antibakteri: false
+      arbutin: false, cpc: false, bpom: "NA18260900286",
+      penuh: "#0B5F9E", angka: "#8FD6FF", kuat: "#A5D8F5", kabut: "#35B0F2"
     },
     {
       id: "vital-fresh", nama: "Vital Fresh", kemasan: "Max Fresh & Brightening", tipe: "spray",
@@ -49,19 +53,21 @@
       momen: "olahraga", aroma: "Hideout, unisex", aromaUtama: "Hideout.",
       untuk: "Olahraga: lari, tenis, basket. Pria dan wanita.", gender: "Pria dan wanita",
       hook: "Segar habis lari, ketiak tetap terawat.",
-      manfaat: "Kesegaran tahan lama, alpha arbutin bantu cerahkan, plus zat antibakteri.",
+      manfaat: "CPC bantu melawan bau akibat keringat, alpha arbutin bantu mencerahkan.",
       wangi: "Hideout yang tipis, nggak bentrok dengan parfum sehabis olahraga.",
-      antibakteri: true
+      arbutin: true, cpc: true, bpom: "NA18260900282",
+      penuh: "#BFE4FA", angka: "#0E5FA3", kuat: "#A9D3F4", kabut: "#35A6F0"
     },
     {
       id: "zen-protect", nama: "Zen Protect", kemasan: "Bright Confidence", tipe: "spray",
-      format: "Spray 60 ml", tint: "#F1EBC4", aksen: "#675A00",
+      format: "Spray 60 ml", tint: "#CDE5F5", aksen: "#17639A",
       momen: "olahraga", aroma: "Parfum “lavish”, unisex", aromaUtama: "Lavish, unisex.",
       untuk: "Olahraga berat, indoor dan outdoor. Pria dan wanita.", gender: "Pria dan wanita",
       hook: "Untuk yang geraknya nggak setengah-setengah.",
-      manfaat: "Nyaman sepanjang hari: 2 antiperspirant, alpha arbutin, dan zat antibakteri.",
+      manfaat: "CPC bantu melawan bau akibat keringat, alpha arbutin bantu mencerahkan.",
       wangi: "Lavish unisex yang lembut, pas dipakai pria maupun wanita.",
-      antibakteri: true
+      arbutin: true, cpc: true, bpom: "NA18260900281",
+      penuh: "#14598C", angka: "#FFD91A", kuat: "#A9D3EE", kabut: "#FFFFFF"
     }
   ];
 
@@ -76,9 +82,9 @@
   ];
 
   var MOMEN = {
-    kantor: { label: "Kerja kantor", video: "img/video/kantor.mp4", poster: "img/video/kantor-poster.webp" },
-    lapangan: { label: "Kerja lapangan", video: "img/video/lapangan.mp4", poster: "img/video/lapangan-poster.webp" },
-    olahraga: { label: "Olahraga", video: "img/video/olahraga.mp4", poster: "img/video/olahraga-poster.webp" }
+    kantor: { label: "Kerja kantor", persona: ["Pekerja kantoran"], video: "img/video/kantor.mp4", poster: "img/video/kantor-poster.webp" },
+    lapangan: { label: "Kerja lapangan", persona: ["Pekerja lapangan"], video: "img/video/lapangan.mp4", poster: "img/video/lapangan-poster.webp" },
+    olahraga: { label: "Olahraga", persona: ["Olahraga indoor", "Olahraga outdoor", "Olahraga berat"], video: "img/video/olahraga.mp4", poster: "img/video/olahraga-poster.webp" }
   };
   /* Video pembuka: reel (kantor, gudang, tinju). HP pakai potongan tegak. */
   var REEL = {
@@ -90,11 +96,18 @@
      halaman toko yang kosong membuat tombolnya tertulis "Tautan menyusul". */
   var TOKO = [
     {
-      id: "shopee", nama: "Shopee", logo: "img/logo/shopee.svg", toko: "",
-      varian: { "crystal-glow": "", "bright-aura": "", "daily-active": "", "max-fresh": "", "vital-fresh": "", "zen-protect": "" }
+      id: "shopee", nama: "Shopee", logo: "img/logo/shopee.svg", toko: "https://shopee.co.id/zerodeo.official",
+      varian: {
+        "crystal-glow": "https://shopee.co.id/product/1937763407/48321273547",
+        "bright-aura": "https://shopee.co.id/product/1937763407/57671268111",
+        "daily-active": "https://shopee.co.id/product/1937763407/40736537079",
+        "max-fresh": "https://shopee.co.id/product/1937763407/57521247399",
+        "vital-fresh": "https://shopee.co.id/product/1937763407/42686617645",
+        "zen-protect": "https://shopee.co.id/product/1937763407/43186613325"
+      }
     },
     {
-      id: "tiktok", nama: "TikTok Shop / Tokopedia", logo: "img/logo/tiktok.svg", toko: "",
+      id: "tiktok", nama: "TikTok Shop / Tokopedia", logo: "img/logo/tiktok.svg", toko: "https://vt.tiktok.com/ZSGtBfcn1/?page=Mall",
       varian: { "crystal-glow": "", "bright-aura": "", "daily-active": "", "max-fresh": "", "vital-fresh": "", "zen-protect": "" }
     }
   ];
@@ -135,14 +148,14 @@
       manfaat: "Manfaatnya beda-beda tiap varian. Pilih satu, lihat punyamu.",
       aromaUtama: "Wanginya beda-beda.",
       wangi: "Ada amethyst, floral, moringa, mint, hideout, sampai lavish. Semua tipis, nyaman seharian.",
-      untuk: "", formatPendek: "Roll on & spray", formatPendekKecil: "roll on dan spray",
+      bpom: "terdaftar untuk keenam varian", untuk: "", formatPendek: "Roll on & spray", formatPendekKecil: "roll on dan spray",
       pakaiJudul: "Oles atau semprot.",
       cocokJudul: "Kamu yang mana?"
     };
     var spray = v.tipe === "spray";
     return {
       pill: v.nama, beli: "Beli " + v.nama, nama: v.nama, kemasan: v.kemasan, format: v.format, manfaat: v.manfaat, wangi: v.wangi, untuk: v.untuk,
-      aromaUtama: v.aromaUtama,
+      aromaUtama: v.aromaUtama, bpom: v.bpom,
       hookKutip: "“" + v.hook + "”",
       momenLabel: MOMEN[v.momen].label,
       formatPendek: formatPendek(v),
@@ -167,14 +180,17 @@
   });
   var tiles = Array.prototype.slice.call(grid.querySelectorAll(".tile"));
 
-  /* Sorot varian per momen */
+  /* Sorot varian per momen, memakai tabel persona (satu varian bisa cocok untuk beberapa momen) */
+  function cocokMomen(id, m) {
+    return PERSONA.some(function (p) { return MOMEN[m].persona.indexOf(p.nama) !== -1 && p.varian.indexOf(id) !== -1; });
+  }
   var momenChips = document.querySelectorAll("[data-momen].chip");
   momenChips.forEach(function (chip) {
     chip.addEventListener("click", function () {
       var on = chip.getAttribute("aria-pressed") !== "true";
       var m = chip.getAttribute("data-momen");
       momenChips.forEach(function (c) { c.setAttribute("aria-pressed", String(on && c === chip)); });
-      tiles.forEach(function (t) { t.classList.toggle("is-redup", on && t.getAttribute("data-momen") !== m); });
+      tiles.forEach(function (t) { t.classList.toggle("is-redup", on && !cocokMomen(t.getAttribute("data-pilih"), m)); });
       putarLatar(on ? MOMEN[m] : null);
     });
   });
@@ -327,6 +343,24 @@
     if (next.complete && next.naturalWidth) next.onload();
   }
 
+  /* Bab cocok: video orang sesuai momen varian, dalam bingkai sendiri. Baru diunduh saat babnya mendekat. */
+  var bingkai = document.querySelector(".bingkai-video");
+  var bingkaiDekat = false;
+  function pasangBingkai(v) {
+    if (!v) return;
+    var m = MOMEN[v.momen];
+    bingkai.poster = m.poster;
+    if (reduceMotion || !bingkaiDekat) return;
+    if (bingkai.getAttribute("src") !== m.video) bingkai.src = m.video;
+    play(bingkai);
+  }
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      bingkaiDekat = entries[0].isIntersecting;
+      if (bingkaiDekat) pasangBingkai(byId[current]); else bingkai.pause();
+    }, { rootMargin: "50% 0px" }).observe(document.getElementById("cocok"));
+  }
+
   function setVarian(id, opts) {
     var v = byId[id] || null;
     var id2 = v ? v.id : null;
@@ -337,6 +371,9 @@
     root.classList.toggle("belum", !v);
     root.style.setProperty("--tint", v ? v.tint : "#E8E6E0");
     root.style.setProperty("--aksen", v ? v.aksen : "#3F403D");
+    [["--penuh", "penuh"], ["--angka", "angka"], ["--kuat", "kuat"], ["--kabut", "kabut"]].forEach(function (w) {
+      if (v && v[w[1]]) root.style.setProperty(w[0], v[w[1]]); else root.style.removeProperty(w[0]);
+    });
     if (v) {
       gerak.classList.toggle("is-rollon", v.tipe === "rollon");
       tukarBotol();
@@ -352,14 +389,15 @@
     bangunUrai(v);
     terapkanPakai();
 
-    /* Aturan klaim: "48 jam · tidak bernoda" hanya roll on, spray "sepanjang hari"; antibakteri hanya Vital Fresh & Zen Protect */
+    /* Aturan klaim (KONTEN.md): 48 jam untuk semua varian; tidak bernoda dan tidak lengket hanya roll on */
     var badges = document.getElementById("badges");
     badges.textContent = "";
-    (!v ? [] : v.tipe === "rollon" ? ["Hingga 48 jam", "Tidak bernoda di baju"] : ["Nyaman sepanjang hari"])
-      .concat(v && v.antibakteri ? ["Mengandung zat antibakteri"] : [])
+    (!v ? [] : v.tipe === "rollon" ? ["Tidak bernoda di baju", "Tidak lengket"] : ["Cepat kering", "Bantu cerahkan ketiak"])
       .forEach(function (b) { badges.appendChild(el("li", { text: b })); });
-    /* Belum memilih: kartu antibakteri tetap tampil, teksnya sudah menyebut variannya */
-    document.querySelectorAll("[data-hanya='antibakteri']").forEach(function (n) { n.hidden = !!v && !v.antibakteri; });
+    document.querySelectorAll("[data-hanya]").forEach(function (n) { n.hidden = !!v && !v[n.getAttribute("data-hanya")]; });
+    document.querySelector(".bahan").classList.toggle("dua", !!v && !v.arbutin && !v.cpc);
+    document.querySelector(".bahan").classList.toggle("is-rollon", !!v && v.tipe === "rollon");
+    pasangBingkai(v);
 
     var langkah = document.getElementById("langkah");
     langkah.textContent = "";
@@ -487,14 +525,16 @@
   /* Pose botol per bab: titik tengah (fraksi layar), skala, putaran. HP: botol di sepertiga atas. */
   var POSE = {
     lebar: {
-      hook: [0.70, 0.55, 1.05, 0], formula: [0.5, 0.60, 0.82, -6], manfaat: [0.27, 0.54, 1, 5],
-      wangi: [0.70, 0.52, 1.05, -4], pakai: [0.28, 0.53, 0.74, 0], cocok: [0.25, 0.55, 0.85, 3]
+      hook: [0.70, 0.55, 1.05, 0], formula: [0.5, 0.63, 0.92, -6], manfaat: [0.5, 0.47, 1.12, 6],
+      wangi: [0.74, 0.66, 1.95, -14], pakai: [0.28, 0.53, 0.74, 0], cocok: [0.42, 0.62, 0.72, 4]
     },
     hp: {
-      hook: [0.5, 0, 0.82, 0], formula: [0.5, 0, 0.9, -6], manfaat: [0.5, 0, 1, 5],
-      wangi: [0.5, 0, 1, -4], pakai: [0.5, 0, 0.5, 0], cocok: [0.5, 0, 0.9, 3]
+      hook: [0.5, 0, 0.82, 0], formula: [0.5, 0, 0.9, -6], manfaat: [0.7, 0, 0.95, 6],
+      wangi: [0.6, 0, 1.95, -12], pakai: [0.5, 0, 0.5, 0], cocok: [0.75, 0, 0.85, 3]
     }
   };
+  /* Kotak botol di CSS digambar 2x lebih besar (--besar) supaya tetap tajam saat di-zoom di bab wangi */
+  var BESAR = 2;
   function hp() { return window.innerWidth <= 760; }
   function kotak() { return { w: gerak.offsetWidth, h: gerak.offsetHeight }; }
 
@@ -516,7 +556,7 @@
         var ox = 0, oy = 0, n = tile;
         while (n && n !== stage) { ox += n.offsetLeft; oy += n.offsetTop; n = n.offsetParent; }
         ox += stage.getBoundingClientRect().left;
-        var s = tile.offsetHeight / k.h;
+        var s = tile.offsetHeight / k.h * BESAR;
         return { x: ox + tile.offsetWidth / 2 - k.w / 2, y: oy + tile.offsetHeight / 2 - k.h / 2, scale: s, rotation: 0, autoAlpha: 1 };
       }
       if (nama === "keluar") {
@@ -525,8 +565,16 @@
       }
       var p = POSE[hp() ? "hp" : "lebar"][nama];
       /* HP: botol di bawah header, isi kotak setinggi --bh */
-      var cy = hp() ? document.querySelector(".site-header").offsetHeight + k.h / 2 + H * 0.01 : p[1] * H;
-      return { x: p[0] * W - k.w / 2, y: cy - k.h / 2, scale: p[2], rotation: p[3], autoAlpha: 1 };
+      var cy = hp() ? document.querySelector(".site-header").offsetHeight + k.h / BESAR / 2 + H * 0.01 : p[1] * H;
+      if (hp() && nama === "wangi") cy = H * (gerak.classList.contains("is-rollon") ? 0.76 : 0.88); /* HP: teks di atas, botol besar terpotong tepi bawah */
+      var cx = p[0] * W, skala = p[2];
+      if (!hp() && nama === "formula" && H < 760) { skala = 0.76; cy = H * 0.67; } /* laptop pendek: jangan menimpa judul */
+      if (!hp() && nama === "cocok") {
+        /* Tepat di antara bingkai video dan teks, berapa pun lebar layarnya */
+        var bk = document.querySelector(".bingkai"), tx = document.querySelector("#cocok .isi");
+        if (tx.offsetWidth) cx = (bk.offsetLeft + bk.offsetWidth + tx.offsetLeft) / 2;
+      }
+      return { x: cx - k.w / 2, y: cy - k.h / 2, scale: skala, rotation: p[3], autoAlpha: 1 };
     };
   }
   var urutan = [["hero", null], ["hook", "hook"], ["formula", "formula"], ["manfaat", "manfaat"],
@@ -582,7 +630,7 @@
       var f = 1 - Math.pow(1 - 0.085, dt / 16.67);
       KUNCI.forEach(function (k) { sekarang[k] += (tgt[k] - sekarang[k]) * f; });
     }
-    gsap.set(gerak, Object.assign({}, sekarang, lepas ? null : { autoAlpha: 0 }));
+    gsap.set(gerak, Object.assign({}, sekarang, { scale: sekarang.scale / BESAR }, lepas ? null : { autoAlpha: 0 }));
   });
   ST.addEventListener("refresh", function () { hitung(); sekarang = null; });
 
@@ -624,7 +672,7 @@
 
   /* Isi tiap bab muncul saat babnya menempel */
   gsap.utils.toArray(".bab").forEach(function (bab) {
-    var anak = bab.querySelectorAll(".isi > *:not(.botol-inline), .bahan li");
+    var anak = bab.querySelectorAll(".isi > *:not(.botol-inline), .bahan li, .raksasa > span:not(.sr), .bingkai");
     gsap.from(anak, {
       y: 36, autoAlpha: 0, duration: 0.7, ease: "power3.out", stagger: 0.08,
       scrollTrigger: { trigger: bab, start: "top 35%", toggleActions: "play none none reverse" }
